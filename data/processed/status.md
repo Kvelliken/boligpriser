@@ -13,7 +13,7 @@
 | bpi_stavanger_sa | SSB | ✅ | 2005K1 | 2026K3 |  |
 | bpi_bergen_sa | SSB | ✅ | 2005K1 | 2026K3 |  |
 | bpi_trondheim_sa | SSB | ✅ | 2005K1 | 2026K3 |  |
-| kpi | SSB | ✅ | 1920M03 | 2026M09 |  |
+| kpi | SSB | ✅ | 1920M03 | 2026M10 |  |
 | befolkning | SSB | ✅ |  |  | 01222: Endringar i befolkninga i løpet av kvartalet, for kommunar, fylke og heile landet (K) 1997K4-2026K2 |
 | bef_norge | SSB | ✅ | 1997K4 | 2026K2 |  |
 | bef_oslo | SSB | ✅ | 1997K4 | 2026K2 |  |
@@ -52,14 +52,14 @@
 | disponibel_inntekt | SSB | ✅ |  |  | 11020: Kvartalsvis inntekts- og kapitalregnskap, etter sektor 1999K1-2026K2 |
 | disp_inntekt | SSB | ✅ | nan | nan |  |
 | disp_inntekt_sa | SSB | ✅ | nan | nan |  |
-| byggekostnad | SSB | ✅ | 1978M01 | 2026M09 |  |
+| byggekostnad | SSB | ✅ | 1978M01 | 2026M10 |  |
 | kreditt_k2 | SSB | ✅ |  |  | 11599: Innenlandsk lånegjeld, sesongjusterte og ujusterte beholdninger og transaksjoner, etter valuta og låntakersektor  |
 | k2_hush_sa | SSB | ✅ | 1987M12 | 2026M09 |  |
 | k2_hush_vekst | SSB | ✅ | 1988M12 | 2026M09 |  |
-| styringsrente | Norges Bank | ✅ | 1991-01-01 | 2026-11-02 |  |
-| statsveksel_12m | Norges Bank | ✅ | 2019-01-02 | 2026-11-02 |  |
-| statsobl_3y | Norges Bank | ✅ | 2019-01-02 | 2026-11-02 |  |
-| statsobl_5y | Norges Bank | ✅ | 2019-01-02 | 2026-11-02 |  |
-| statsobl_10y | Norges Bank | ✅ | 2019-01-02 | 2026-11-02 |  |
-| eurnok | Norges Bank | ✅ | 1999-01-04 | 2026-11-02 |  |
-| brent_usd | FRED | ✅ | 1987-05-20 | 2026-10-27 |  |
+| styringsrente | Norges Bank | ✅ | 1991-01-01 | 2026-11-13 |  |
+| statsveksel_12m | Norges Bank | ✅ | 2019-01-02 | 2026-11-13 |  |
+| statsobl_3y | Norges Bank | ✅ | 2019-01-02 | 2026-11-13 |  |
+| statsobl_5y | Norges Bank | ✅ | 2019-01-02 | 2026-11-13 |  |
+| statsobl_10y | Norges Bank | ✅ | 2019-01-02 | 2026-11-13 |  |
+| eurnok | Norges Bank | ✅ | 1999-01-04 | 2026-11-13 |  |
+| brent_usd | FRED | ✅ | 1987-05-20 | 2026-11-11 |  |

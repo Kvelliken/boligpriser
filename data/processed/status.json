@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-03T11:24:32+00:00",
+  "fetched_at": "2026-11-16T13:30:43+00:00",
   "series": {
     "boligpriser": {
       "source": "SSB",
@@ -105,8 +105,8 @@
       "table": "14710",
       "ok": true,
       "first": "1920M03",
-      "last": "2026M09",
-      "n": 1279,
+      "last": "2026M10",
+      "n": 1280,
       "critical": true
     },
     "befolkning": {
@@ -456,8 +456,8 @@
       "table": "08651",
       "ok": true,
       "first": "1978M01",
-      "last": "2026M09",
-      "n": 585,
+      "last": "2026M10",
+      "n": 586,
       "critical": false
     },
     "kreditt_k2": {
@@ -492,56 +492,56 @@
       "ok": true,
       "critical": true,
       "first": "1991-01-01",
-      "last": "2026-11-02",
-      "n": 9055
+      "last": "2026-11-13",
+      "n": 9064
     },
     "statsveksel_12m": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "2019-01-02",
-      "last": "2026-11-02",
-      "n": 1966
+      "last": "2026-11-13",
+      "n": 1975
     },
     "statsobl_3y": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "2019-01-02",
-      "last": "2026-11-02",
-      "n": 1966
+      "last": "2026-11-13",
+      "n": 1975
     },
     "statsobl_5y": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "2019-01-02",
-      "last": "2026-11-02",
-      "n": 1966
+      "last": "2026-11-13",
+      "n": 1975
     },
     "statsobl_10y": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "2019-01-02",
-      "last": "2026-11-02",
-      "n": 1966
+      "last": "2026-11-13",
+      "n": 1975
     },
     "eurnok": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "1999-01-04",
-      "last": "2026-11-02",
-      "n": 7011
+      "last": "2026-11-13",
+      "n": 7020
     },
     "brent_usd": {
       "source": "FRED",
       "ok": true,
       "critical": false,
       "first": "1987-05-20",
-      "last": "2026-10-27",
-      "n": 9117
+      "last": "2026-11-11",
+      "n": 9128
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-16T13:30:43+00:00",
+  "fetched_at": "2026-11-26T14:58:07+00:00",
   "series": {
     "boligpriser": {
       "source": "SSB",
@@ -113,9 +113,9 @@
       "source": "SSB",
       "table": "01222",
       "critical": false,
-      "title": "01222: Endringar i befolkninga i løpet av kvartalet, for kommunar, fylke og heile landet (K) 1997K4-2026K2",
-      "cells": 2990,
-      "rows": 2990,
+      "title": "01222: Endringar i befolkninga i løpet av kvartalet, for kommunar, fylke og heile landet (K) 1997K4-2026K3",
+      "cells": 3016,
+      "rows": 3016,
       "ok": true
     },
     "bef_norge": {
@@ -123,8 +123,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "bef_oslo": {
@@ -132,8 +132,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "bef_baerum": {
@@ -141,8 +141,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "bef_bergen": {
@@ -150,8 +150,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "bef_trondheim": {
@@ -159,8 +159,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "bef_stavanger": {
@@ -168,8 +168,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "nettoinnfl_norge": {
@@ -177,8 +177,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "nettoinnfl_oslo": {
@@ -186,8 +186,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "nettoinnfl_baerum": {
@@ -195,8 +195,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "nettoinnfl_bergen": {
@@ -204,8 +204,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "nettoinnfl_trondheim": {
@@ -213,8 +213,8 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "nettoinnfl_stavanger": {
@@ -222,17 +222,17 @@
       "table": "01222",
       "ok": true,
       "first": "1997K4",
-      "last": "2026K2",
-      "n": 115,
+      "last": "2026K3",
+      "n": 116,
       "critical": false
     },
     "aku": {
       "source": "SSB",
       "table": "13760",
       "critical": false,
-      "title": "13760: Arbeidsstyrken, sysselsatte, arbeidsledige og utførte ukeverk, etter kjønn og alder. Brudd- og sesongjusterte tall 2006M01-2026M09",
-      "cells": 498,
-      "rows": 498,
+      "title": "13760: Arbeidsstyrken, sysselsatte, arbeidsledige og utførte ukeverk, etter kjønn og alder. Brudd- og sesongjusterte tall 2006M01-2026M10",
+      "cells": 500,
+      "rows": 500,
       "ok": true
     },
     "aku_ledighet": {
@@ -240,8 +240,8 @@
       "table": "13760",
       "ok": true,
       "first": "2006M01",
-      "last": "2026M09",
-      "n": 249,
+      "last": "2026M10",
+      "n": 250,
       "critical": false
     },
     "aku_sysselsatt_andel": {
@@ -249,8 +249,8 @@
       "table": "13760",
       "ok": true,
       "first": "2009M01",
-      "last": "2026M09",
-      "n": 213,
+      "last": "2026M10",
+      "n": 214,
       "critical": false
     },
     "boliglansrente_ny": {
@@ -464,9 +464,9 @@
       "source": "SSB",
       "table": "11599",
       "critical": false,
-      "title": "11599: Innenlandsk lånegjeld, sesongjusterte og ujusterte beholdninger og transaksjoner, etter valuta og låntakersektor 1985M12-2026M09",
-      "cells": 980,
-      "rows": 980,
+      "title": "11599: Innenlandsk lånegjeld, sesongjusterte og ujusterte beholdninger og transaksjoner, etter valuta og låntakersektor 1985M12-2026M10",
+      "cells": 982,
+      "rows": 982,
       "ok": true
     },
     "k2_hush_sa": {
@@ -474,8 +474,8 @@
       "table": "11599",
       "ok": true,
       "first": "1987M12",
-      "last": "2026M09",
-      "n": 466,
+      "last": "2026M10",
+      "n": 467,
       "critical": false
     },
     "k2_hush_vekst": {
@@ -483,8 +483,8 @@
       "table": "11599",
       "ok": true,
       "first": "1988M12",
-      "last": "2026M09",
-      "n": 454,
+      "last": "2026M10",
+      "n": 455,
       "critical": false
     },
     "styringsrente": {
@@ -492,56 +492,56 @@
       "ok": true,
       "critical": true,
       "first": "1991-01-01",
-      "last": "2026-11-13",
-      "n": 9064
+      "last": "2026-11-25",
+      "n": 9072
     },
     "statsveksel_12m": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "2019-01-02",
-      "last": "2026-11-13",
-      "n": 1975
+      "last": "2026-11-25",
+      "n": 1983
     },
     "statsobl_3y": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "2019-01-02",
-      "last": "2026-11-13",
-      "n": 1975
+      "last": "2026-11-25",
+      "n": 1983
     },
     "statsobl_5y": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "2019-01-02",
-      "last": "2026-11-13",
-      "n": 1975
+      "last": "2026-11-25",
+      "n": 1983
     },
     "statsobl_10y": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "2019-01-02",
-      "last": "2026-11-13",
-      "n": 1975
+      "last": "2026-11-25",
+      "n": 1983
     },
     "eurnok": {
       "source": "Norges Bank",
       "ok": true,
       "critical": false,
       "first": "1999-01-04",
-      "last": "2026-11-13",
-      "n": 7020
+      "last": "2026-11-25",
+      "n": 7028
     },
     "brent_usd": {
       "source": "FRED",
       "ok": true,
       "critical": false,
       "first": "1987-05-20",
-      "last": "2026-11-11",
-      "n": 9128
+      "last": "2026-11-24",
+      "n": 9137
     }
   }
 }

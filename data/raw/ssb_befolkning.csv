@@ -114,6 +114,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 0,Folketallet11,2025K4,5627400,Hele landet,Befolkning ved utgangen av kvartalet
 0,Folketallet11,2026K1,5633770,Hele landet,Befolkning ved utgangen av kvartalet
 0,Folketallet11,2026K2,5636904,Hele landet,Befolkning ved utgangen av kvartalet
+0,Folketallet11,2026K3,5646598,Hele landet,Befolkning ved utgangen av kvartalet
 0,Nettoinnflytting9,1997K4,3066,Hele landet,"Nettoinnflytting, inkl. inn- og utvandring"
 0,Nettoinnflytting9,1998K1,3154,Hele landet,"Nettoinnflytting, inkl. inn- og utvandring"
 0,Nettoinnflytting9,1998K2,3601,Hele landet,"Nettoinnflytting, inkl. inn- og utvandring"
@@ -229,6 +230,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 0,Nettoinnflytting9,2025K4,8063,Hele landet,"Nettoinnflytting, inkl. inn- og utvandring"
 0,Nettoinnflytting9,2026K1,4851,Hele landet,"Nettoinnflytting, inkl. inn- og utvandring"
 0,Nettoinnflytting9,2026K2,-1590,Hele landet,"Nettoinnflytting, inkl. inn- og utvandring"
+0,Nettoinnflytting9,2026K3,4651,Hele landet,"Nettoinnflytting, inkl. inn- og utvandring"
 3201,Folketallet11,1997K4,0,Bærum,Befolkning ved utgangen av kvartalet
 3201,Folketallet11,1998K1,0,Bærum,Befolkning ved utgangen av kvartalet
 3201,Folketallet11,1998K2,0,Bærum,Befolkning ved utgangen av kvartalet
@@ -344,6 +346,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 3201,Folketallet11,2025K4,133228,Bærum,Befolkning ved utgangen av kvartalet
 3201,Folketallet11,2026K1,133374,Bærum,Befolkning ved utgangen av kvartalet
 3201,Folketallet11,2026K2,133712,Bærum,Befolkning ved utgangen av kvartalet
+3201,Folketallet11,2026K3,134101,Bærum,Befolkning ved utgangen av kvartalet
 3201,Nettoinnflytting9,1997K4,0,Bærum,"Nettoinnflytting, inkl. inn- og utvandring"
 3201,Nettoinnflytting9,1998K1,0,Bærum,"Nettoinnflytting, inkl. inn- og utvandring"
 3201,Nettoinnflytting9,1998K2,0,Bærum,"Nettoinnflytting, inkl. inn- og utvandring"
@@ -459,6 +462,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 3201,Nettoinnflytting9,2025K4,-44,Bærum,"Nettoinnflytting, inkl. inn- og utvandring"
 3201,Nettoinnflytting9,2026K1,119,Bærum,"Nettoinnflytting, inkl. inn- og utvandring"
 3201,Nettoinnflytting9,2026K2,164,Bærum,"Nettoinnflytting, inkl. inn- og utvandring"
+3201,Nettoinnflytting9,2026K3,253,Bærum,"Nettoinnflytting, inkl. inn- og utvandring"
 3024,Folketallet11,1997K4,0,Bærum (2020-2023),Befolkning ved utgangen av kvartalet
 3024,Folketallet11,1998K1,0,Bærum (2020-2023),Befolkning ved utgangen av kvartalet
 3024,Folketallet11,1998K2,0,Bærum (2020-2023),Befolkning ved utgangen av kvartalet
@@ -574,6 +578,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 3024,Folketallet11,2025K4,0,Bærum (2020-2023),Befolkning ved utgangen av kvartalet
 3024,Folketallet11,2026K1,0,Bærum (2020-2023),Befolkning ved utgangen av kvartalet
 3024,Folketallet11,2026K2,0,Bærum (2020-2023),Befolkning ved utgangen av kvartalet
+3024,Folketallet11,2026K3,0,Bærum (2020-2023),Befolkning ved utgangen av kvartalet
 3024,Nettoinnflytting9,1997K4,0,Bærum (2020-2023),"Nettoinnflytting, inkl. inn- og utvandring"
 3024,Nettoinnflytting9,1998K1,0,Bærum (2020-2023),"Nettoinnflytting, inkl. inn- og utvandring"
 3024,Nettoinnflytting9,1998K2,0,Bærum (2020-2023),"Nettoinnflytting, inkl. inn- og utvandring"
@@ -689,6 +694,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 3024,Nettoinnflytting9,2025K4,0,Bærum (2020-2023),"Nettoinnflytting, inkl. inn- og utvandring"
 3024,Nettoinnflytting9,2026K1,0,Bærum (2020-2023),"Nettoinnflytting, inkl. inn- og utvandring"
 3024,Nettoinnflytting9,2026K2,0,Bærum (2020-2023),"Nettoinnflytting, inkl. inn- og utvandring"
+3024,Nettoinnflytting9,2026K3,0,Bærum (2020-2023),"Nettoinnflytting, inkl. inn- og utvandring"
 0219,Folketallet11,1997K4,99538,Bærum (-2019),Befolkning ved utgangen av kvartalet
 0219,Folketallet11,1998K1,99995,Bærum (-2019),Befolkning ved utgangen av kvartalet
 0219,Folketallet11,1998K2,100347,Bærum (-2019),Befolkning ved utgangen av kvartalet
@@ -804,6 +810,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 0219,Folketallet11,2025K4,0,Bærum (-2019),Befolkning ved utgangen av kvartalet
 0219,Folketallet11,2026K1,0,Bærum (-2019),Befolkning ved utgangen av kvartalet
 0219,Folketallet11,2026K2,0,Bærum (-2019),Befolkning ved utgangen av kvartalet
+0219,Folketallet11,2026K3,0,Bærum (-2019),Befolkning ved utgangen av kvartalet
 0219,Nettoinnflytting9,1997K4,78,Bærum (-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 0219,Nettoinnflytting9,1998K1,236,Bærum (-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 0219,Nettoinnflytting9,1998K2,186,Bærum (-2019),"Nettoinnflytting, inkl. inn- og utvandring"
@@ -919,6 +926,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 0219,Nettoinnflytting9,2025K4,0,Bærum (-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 0219,Nettoinnflytting9,2026K1,0,Bærum (-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 0219,Nettoinnflytting9,2026K2,0,Bærum (-2019),"Nettoinnflytting, inkl. inn- og utvandring"
+0219,Nettoinnflytting9,2026K3,0,Bærum (-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 03,Folketallet11,1997K4,500037,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 03,Folketallet11,1998K1,501234,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 03,Folketallet11,1998K2,501994,Oslo - Oslove,Befolkning ved utgangen av kvartalet
@@ -1034,6 +1042,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 03,Folketallet11,2025K4,728714,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 03,Folketallet11,2026K1,729799,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 03,Folketallet11,2026K2,729437,Oslo - Oslove,Befolkning ved utgangen av kvartalet
+03,Folketallet11,2026K3,731375,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 03,Nettoinnflytting9,1997K4,0,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 03,Nettoinnflytting9,1998K1,1208,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 03,Nettoinnflytting9,1998K2,-244,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
@@ -1149,6 +1158,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 03,Nettoinnflytting9,2025K4,-154,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 03,Nettoinnflytting9,2026K1,-30,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 03,Nettoinnflytting9,2026K2,-2066,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
+03,Nettoinnflytting9,2026K3,257,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 0301,Folketallet11,1997K4,500037,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 0301,Folketallet11,1998K1,501234,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 0301,Folketallet11,1998K2,501994,Oslo - Oslove,Befolkning ved utgangen av kvartalet
@@ -1264,6 +1274,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 0301,Folketallet11,2025K4,728714,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 0301,Folketallet11,2026K1,729799,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 0301,Folketallet11,2026K2,729437,Oslo - Oslove,Befolkning ved utgangen av kvartalet
+0301,Folketallet11,2026K3,731375,Oslo - Oslove,Befolkning ved utgangen av kvartalet
 0301,Nettoinnflytting9,1997K4,93,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 0301,Nettoinnflytting9,1998K1,1208,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 0301,Nettoinnflytting9,1998K2,-244,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
@@ -1379,6 +1390,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 0301,Nettoinnflytting9,2025K4,-154,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 0301,Nettoinnflytting9,2026K1,-30,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 0301,Nettoinnflytting9,2026K2,-2066,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
+0301,Nettoinnflytting9,2026K3,257,Oslo - Oslove,"Nettoinnflytting, inkl. inn- og utvandring"
 1103,Folketallet11,1997K4,106788,Stavanger,Befolkning ved utgangen av kvartalet
 1103,Folketallet11,1998K1,107230,Stavanger,Befolkning ved utgangen av kvartalet
 1103,Folketallet11,1998K2,107443,Stavanger,Befolkning ved utgangen av kvartalet
@@ -1494,6 +1506,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 1103,Folketallet11,2025K4,151669,Stavanger,Befolkning ved utgangen av kvartalet
 1103,Folketallet11,2026K1,151757,Stavanger,Befolkning ved utgangen av kvartalet
 1103,Folketallet11,2026K2,151761,Stavanger,Befolkning ved utgangen av kvartalet
+1103,Folketallet11,2026K3,152198,Stavanger,Befolkning ved utgangen av kvartalet
 1103,Nettoinnflytting9,1997K4,156,Stavanger,"Nettoinnflytting, inkl. inn- og utvandring"
 1103,Nettoinnflytting9,1998K1,181,Stavanger,"Nettoinnflytting, inkl. inn- og utvandring"
 1103,Nettoinnflytting9,1998K2,-36,Stavanger,"Nettoinnflytting, inkl. inn- og utvandring"
@@ -1609,6 +1622,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 1103,Nettoinnflytting9,2025K4,123,Stavanger,"Nettoinnflytting, inkl. inn- og utvandring"
 1103,Nettoinnflytting9,2026K1,-3,Stavanger,"Nettoinnflytting, inkl. inn- og utvandring"
 1103,Nettoinnflytting9,2026K2,-215,Stavanger,"Nettoinnflytting, inkl. inn- og utvandring"
+1103,Nettoinnflytting9,2026K3,241,Stavanger,"Nettoinnflytting, inkl. inn- og utvandring"
 4601,Folketallet11,1997K4,0,Bergen,Befolkning ved utgangen av kvartalet
 4601,Folketallet11,1998K1,0,Bergen,Befolkning ved utgangen av kvartalet
 4601,Folketallet11,1998K2,0,Bergen,Befolkning ved utgangen av kvartalet
@@ -1724,6 +1738,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 4601,Folketallet11,2025K4,294860,Bergen,Befolkning ved utgangen av kvartalet
 4601,Folketallet11,2026K1,295426,Bergen,Befolkning ved utgangen av kvartalet
 4601,Folketallet11,2026K2,295009,Bergen,Befolkning ved utgangen av kvartalet
+4601,Folketallet11,2026K3,295589,Bergen,Befolkning ved utgangen av kvartalet
 4601,Nettoinnflytting9,1997K4,0,Bergen,"Nettoinnflytting, inkl. inn- og utvandring"
 4601,Nettoinnflytting9,1998K1,0,Bergen,"Nettoinnflytting, inkl. inn- og utvandring"
 4601,Nettoinnflytting9,1998K2,0,Bergen,"Nettoinnflytting, inkl. inn- og utvandring"
@@ -1839,6 +1854,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 4601,Nettoinnflytting9,2025K4,229,Bergen,"Nettoinnflytting, inkl. inn- og utvandring"
 4601,Nettoinnflytting9,2026K1,319,Bergen,"Nettoinnflytting, inkl. inn- og utvandring"
 4601,Nettoinnflytting9,2026K2,-798,Bergen,"Nettoinnflytting, inkl. inn- og utvandring"
+4601,Nettoinnflytting9,2026K3,185,Bergen,"Nettoinnflytting, inkl. inn- og utvandring"
 1201,Folketallet11,1997K4,225388,Bergen (1972-2019),Befolkning ved utgangen av kvartalet
 1201,Folketallet11,1998K1,225933,Bergen (1972-2019),Befolkning ved utgangen av kvartalet
 1201,Folketallet11,1998K2,226180,Bergen (1972-2019),Befolkning ved utgangen av kvartalet
@@ -1954,6 +1970,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 1201,Folketallet11,2025K4,0,Bergen (1972-2019),Befolkning ved utgangen av kvartalet
 1201,Folketallet11,2026K1,0,Bergen (1972-2019),Befolkning ved utgangen av kvartalet
 1201,Folketallet11,2026K2,0,Bergen (1972-2019),Befolkning ved utgangen av kvartalet
+1201,Folketallet11,2026K3,0,Bergen (1972-2019),Befolkning ved utgangen av kvartalet
 1201,Nettoinnflytting9,1997K4,26,Bergen (1972-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 1201,Nettoinnflytting9,1998K1,227,Bergen (1972-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 1201,Nettoinnflytting9,1998K2,-25,Bergen (1972-2019),"Nettoinnflytting, inkl. inn- og utvandring"
@@ -2069,6 +2086,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 1201,Nettoinnflytting9,2025K4,0,Bergen (1972-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 1201,Nettoinnflytting9,2026K1,0,Bergen (1972-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 1201,Nettoinnflytting9,2026K2,0,Bergen (1972-2019),"Nettoinnflytting, inkl. inn- og utvandring"
+1201,Nettoinnflytting9,2026K3,0,Bergen (1972-2019),"Nettoinnflytting, inkl. inn- og utvandring"
 13,Folketallet11,1997K4,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 13,Folketallet11,1998K1,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 13,Folketallet11,1998K2,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
@@ -2184,6 +2202,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 13,Folketallet11,2025K4,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 13,Folketallet11,2026K1,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 13,Folketallet11,2026K2,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
+13,Folketallet11,2026K3,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 13,Nettoinnflytting9,1997K4,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 13,Nettoinnflytting9,1998K1,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 13,Nettoinnflytting9,1998K2,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
@@ -2299,6 +2318,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 13,Nettoinnflytting9,2025K4,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 13,Nettoinnflytting9,2026K1,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 13,Nettoinnflytting9,2026K2,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
+13,Nettoinnflytting9,2026K3,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 1301,Folketallet11,1997K4,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 1301,Folketallet11,1998K1,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 1301,Folketallet11,1998K2,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
@@ -2414,6 +2434,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 1301,Folketallet11,2025K4,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 1301,Folketallet11,2026K1,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 1301,Folketallet11,2026K2,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
+1301,Folketallet11,2026K3,0,Bergen (-1971),Befolkning ved utgangen av kvartalet
 1301,Nettoinnflytting9,1997K4,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 1301,Nettoinnflytting9,1998K1,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 1301,Nettoinnflytting9,1998K2,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
@@ -2529,6 +2550,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 1301,Nettoinnflytting9,2025K4,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 1301,Nettoinnflytting9,2026K1,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 1301,Nettoinnflytting9,2026K2,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
+1301,Nettoinnflytting9,2026K3,0,Bergen (-1971),"Nettoinnflytting, inkl. inn- og utvandring"
 5001,Folketallet11,1997K4,0,Trondheim - Tråante,Befolkning ved utgangen av kvartalet
 5001,Folketallet11,1998K1,0,Trondheim - Tråante,Befolkning ved utgangen av kvartalet
 5001,Folketallet11,1998K2,0,Trondheim - Tråante,Befolkning ved utgangen av kvartalet
@@ -2644,6 +2666,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 5001,Folketallet11,2025K4,218460,Trondheim - Tråante,Befolkning ved utgangen av kvartalet
 5001,Folketallet11,2026K1,219152,Trondheim - Tråante,Befolkning ved utgangen av kvartalet
 5001,Folketallet11,2026K2,218787,Trondheim - Tråante,Befolkning ved utgangen av kvartalet
+5001,Folketallet11,2026K3,219759,Trondheim - Tråante,Befolkning ved utgangen av kvartalet
 5001,Nettoinnflytting9,1997K4,0,Trondheim - Tråante,"Nettoinnflytting, inkl. inn- og utvandring"
 5001,Nettoinnflytting9,1998K1,0,Trondheim - Tråante,"Nettoinnflytting, inkl. inn- og utvandring"
 5001,Nettoinnflytting9,1998K2,0,Trondheim - Tråante,"Nettoinnflytting, inkl. inn- og utvandring"
@@ -2759,6 +2782,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 5001,Nettoinnflytting9,2025K4,485,Trondheim - Tråante,"Nettoinnflytting, inkl. inn- og utvandring"
 5001,Nettoinnflytting9,2026K1,458,Trondheim - Tråante,"Nettoinnflytting, inkl. inn- og utvandring"
 5001,Nettoinnflytting9,2026K2,-712,Trondheim - Tråante,"Nettoinnflytting, inkl. inn- og utvandring"
+5001,Nettoinnflytting9,2026K3,638,Trondheim - Tråante,"Nettoinnflytting, inkl. inn- og utvandring"
 1601,Folketallet11,1997K4,145594,Trondheim (-2017),Befolkning ved utgangen av kvartalet
 1601,Folketallet11,1998K1,145895,Trondheim (-2017),Befolkning ved utgangen av kvartalet
 1601,Folketallet11,1998K2,146252,Trondheim (-2017),Befolkning ved utgangen av kvartalet
@@ -2874,6 +2898,7 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 1601,Folketallet11,2025K4,0,Trondheim (-2017),Befolkning ved utgangen av kvartalet
 1601,Folketallet11,2026K1,0,Trondheim (-2017),Befolkning ved utgangen av kvartalet
 1601,Folketallet11,2026K2,0,Trondheim (-2017),Befolkning ved utgangen av kvartalet
+1601,Folketallet11,2026K3,0,Trondheim (-2017),Befolkning ved utgangen av kvartalet
 1601,Nettoinnflytting9,1997K4,-85,Trondheim (-2017),"Nettoinnflytting, inkl. inn- og utvandring"
 1601,Nettoinnflytting9,1998K1,-23,Trondheim (-2017),"Nettoinnflytting, inkl. inn- og utvandring"
 1601,Nettoinnflytting9,1998K2,79,Trondheim (-2017),"Nettoinnflytting, inkl. inn- og utvandring"
@@ -2989,3 +3014,4 @@ Region,ContentsCode,period,value,Region_label,ContentsCode_label
 1601,Nettoinnflytting9,2025K4,0,Trondheim (-2017),"Nettoinnflytting, inkl. inn- og utvandring"
 1601,Nettoinnflytting9,2026K1,0,Trondheim (-2017),"Nettoinnflytting, inkl. inn- og utvandring"
 1601,Nettoinnflytting9,2026K2,0,Trondheim (-2017),"Nettoinnflytting, inkl. inn- og utvandring"
+1601,Nettoinnflytting9,2026K3,0,Trondheim (-2017),"Nettoinnflytting, inkl. inn- og utvandring"

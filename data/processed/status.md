@@ -14,22 +14,22 @@
 | bpi_bergen_sa | SSB | ✅ | 2005K1 | 2026K3 |  |
 | bpi_trondheim_sa | SSB | ✅ | 2005K1 | 2026K3 |  |
 | kpi | SSB | ✅ | 1920M03 | 2026M10 |  |
-| befolkning | SSB | ✅ |  |  | 01222: Endringar i befolkninga i løpet av kvartalet, for kommunar, fylke og heile landet (K) 1997K4-2026K2 |
-| bef_norge | SSB | ✅ | 1997K4 | 2026K2 |  |
-| bef_oslo | SSB | ✅ | 1997K4 | 2026K2 |  |
-| bef_baerum | SSB | ✅ | 1997K4 | 2026K2 |  |
-| bef_bergen | SSB | ✅ | 1997K4 | 2026K2 |  |
-| bef_trondheim | SSB | ✅ | 1997K4 | 2026K2 |  |
-| bef_stavanger | SSB | ✅ | 1997K4 | 2026K2 |  |
-| nettoinnfl_norge | SSB | ✅ | 1997K4 | 2026K2 |  |
-| nettoinnfl_oslo | SSB | ✅ | 1997K4 | 2026K2 |  |
-| nettoinnfl_baerum | SSB | ✅ | 1997K4 | 2026K2 |  |
-| nettoinnfl_bergen | SSB | ✅ | 1997K4 | 2026K2 |  |
-| nettoinnfl_trondheim | SSB | ✅ | 1997K4 | 2026K2 |  |
-| nettoinnfl_stavanger | SSB | ✅ | 1997K4 | 2026K2 |  |
+| befolkning | SSB | ✅ |  |  | 01222: Endringar i befolkninga i løpet av kvartalet, for kommunar, fylke og heile landet (K) 1997K4-2026K3 |
+| bef_norge | SSB | ✅ | 1997K4 | 2026K3 |  |
+| bef_oslo | SSB | ✅ | 1997K4 | 2026K3 |  |
+| bef_baerum | SSB | ✅ | 1997K4 | 2026K3 |  |
+| bef_bergen | SSB | ✅ | 1997K4 | 2026K3 |  |
+| bef_trondheim | SSB | ✅ | 1997K4 | 2026K3 |  |
+| bef_stavanger | SSB | ✅ | 1997K4 | 2026K3 |  |
+| nettoinnfl_norge | SSB | ✅ | 1997K4 | 2026K3 |  |
+| nettoinnfl_oslo | SSB | ✅ | 1997K4 | 2026K3 |  |
+| nettoinnfl_baerum | SSB | ✅ | 1997K4 | 2026K3 |  |
+| nettoinnfl_bergen | SSB | ✅ | 1997K4 | 2026K3 |  |
+| nettoinnfl_trondheim | SSB | ✅ | 1997K4 | 2026K3 |  |
+| nettoinnfl_stavanger | SSB | ✅ | 1997K4 | 2026K3 |  |
 | aku | SSB | ✅ |  |  | 13760: Arbeidsstyrken, sysselsatte, arbeidsledige og utførte ukeverk, etter kjønn og alder. Brudd- og sesongjusterte tal |
-| aku_ledighet | SSB | ✅ | 2006M01 | 2026M09 |  |
-| aku_sysselsatt_andel | SSB | ✅ | 2009M01 | 2026M09 |  |
+| aku_ledighet | SSB | ✅ | 2006M01 | 2026M10 |  |
+| aku_sysselsatt_andel | SSB | ✅ | 2009M01 | 2026M10 |  |
 | boliglansrente_ny | SSB | ✅ |  |  | 10748: Renter på nye boliglån, etter utlånstype, sektor og bindingstid. Utvalg av banker og kredittforetak (prosent) 201 |
 | rente_ny_total | SSB | ✅ | 2013M12 | 2026M09 |  |
 | rente_ny_flytende | SSB | ✅ | 2013M12 | 2026M09 |  |
@@ -54,12 +54,12 @@
 | disp_inntekt_sa | SSB | ✅ | nan | nan |  |
 | byggekostnad | SSB | ✅ | 1978M01 | 2026M10 |  |
 | kreditt_k2 | SSB | ✅ |  |  | 11599: Innenlandsk lånegjeld, sesongjusterte og ujusterte beholdninger og transaksjoner, etter valuta og låntakersektor  |
-| k2_hush_sa | SSB | ✅ | 1987M12 | 2026M09 |  |
-| k2_hush_vekst | SSB | ✅ | 1988M12 | 2026M09 |  |
-| styringsrente | Norges Bank | ✅ | 1991-01-01 | 2026-11-13 |  |
-| statsveksel_12m | Norges Bank | ✅ | 2019-01-02 | 2026-11-13 |  |
-| statsobl_3y | Norges Bank | ✅ | 2019-01-02 | 2026-11-13 |  |
-| statsobl_5y | Norges Bank | ✅ | 2019-01-02 | 2026-11-13 |  |
-| statsobl_10y | Norges Bank | ✅ | 2019-01-02 | 2026-11-13 |  |
-| eurnok | Norges Bank | ✅ | 1999-01-04 | 2026-11-13 |  |
-| brent_usd | FRED | ✅ | 1987-05-20 | 2026-11-11 |  |
+| k2_hush_sa | SSB | ✅ | 1987M12 | 2026M10 |  |
+| k2_hush_vekst | SSB | ✅ | 1988M12 | 2026M10 |  |
+| styringsrente | Norges Bank | ✅ | 1991-01-01 | 2026-11-25 |  |
+| statsveksel_12m | Norges Bank | ✅ | 2019-01-02 | 2026-11-25 |  |
+| statsobl_3y | Norges Bank | ✅ | 2019-01-02 | 2026-11-25 |  |
+| statsobl_5y | Norges Bank | ✅ | 2019-01-02 | 2026-11-25 |  |
+| statsobl_10y | Norges Bank | ✅ | 2019-01-02 | 2026-11-25 |  |
+| eurnok | Norges Bank | ✅ | 1999-01-04 | 2026-11-25 |  |
+| brent_usd | FRED | ✅ | 1987-05-20 | 2026-11-24 |  |
